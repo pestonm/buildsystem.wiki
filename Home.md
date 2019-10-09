@@ -10,10 +10,10 @@ This repo contains files which sets up a pipeline as code for CI/CD processes.
 ### Sonatype Nexus
 - Artifact Storage
 ### Kubernetes Deployment
-
-## Use Microsoft Azure for PAAS
+### Microsoft Azure for PAAS
 
 ----
+
 ## Code Development
 - Simple Java File
 - Maven to build 
