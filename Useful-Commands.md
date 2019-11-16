@@ -6,3 +6,7 @@
 
 ## Run the Container - deploy to Nexus Snapshots
 `docker run -it -v maven-repo:/root/.m2 gitclonemaven2 mvn clean deploy -s /app/workspace/.m2/settings.xml`
+
+
+## Useful links
+[Docker Hub Nexus 3](https://hub.docker.com/r/sonatype/nexus3/)
